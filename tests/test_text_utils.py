@@ -27,3 +27,19 @@ def test_is_palindrome_true():
 
 def test_is_palindrome_false():
     assert is_palindrome("hello") is False
+
+
+def test_is_palindrome_with_spaces():
+    assert is_palindrome("a man a plan a canal panama") is True
+
+
+def test_truncate_short_text():
+    assert truncate("hi", 10) == "hi"
+
+
+def test_truncate_exact_length():
+    assert truncate("hello", 5) == "hello"
+
+
+def test_truncate_long_text():
+    assert truncate("hello world", 5) == "hello..."
